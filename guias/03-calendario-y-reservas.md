@@ -36,7 +36,7 @@ Debajo contás con:
 
 ![Calendario leyendas](../imagenes/03_01_calendario.png)
 
-*Imagen del Calendario para las reservas*
+*Imagen del Calendario para las reservas* 
 
 ---
 
