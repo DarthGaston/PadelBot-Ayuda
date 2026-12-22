@@ -16,6 +16,7 @@ El Panel Web de PadelBot funciona directamente desde cualquier navegador (PC, no
 *Pantalla de inicio de sesión del panel.*
 
 
+
 ### ¿Olvidaste tu contraseña?
 
 * **Si sos Administrador:** en la pantalla de login hacé clic en **¿Olvidaste tu contraseña?**. El sistema envía un **código de 6 dígitos** al correo de recuperación configurado en *Configuración → Seguridad y Recuperación*. Ingresá el código y definí tu nueva clave.
