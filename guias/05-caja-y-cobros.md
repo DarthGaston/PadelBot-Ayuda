@@ -6,7 +6,7 @@ El módulo **Caja** centraliza todos los ingresos por alquileres de canchas, se�
 
 ![modulo caja](../imagenes/05_00_modulo_caja.png)
 
-*Menú Caja*
+*Imagen Menú Caja*
 
 ---
 
