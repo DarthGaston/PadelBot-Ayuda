@@ -34,7 +34,9 @@ Debajo contás con:
 | 🟡 **Amarillo / Ámbar** | **Clase Grupal:** horario ocupado por profesor/alumnos. |
 | 🟣 **Violeta** | **Torneo:** cancha bloqueada por competencia. |
 
-<div class="captura-box">📸 <strong>[CAPTURA OPCIONAL]:</strong> Grilla del calendario mostrando la leyenda de colores y turnos cargados.</div>
+![Calendario leyendas](../imagenes/03_01_calendario.png)
+
+*Imagen del Calendario para las reservas*
 
 ---
 
