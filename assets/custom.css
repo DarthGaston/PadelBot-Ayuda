@@ -278,4 +278,6 @@ body {
   margin-top: 6px;
   font-size: 0.85rem;
   color: var(--pb-muted);
+  margin: 16px auto 8px;
+  text-align: center;
 }
