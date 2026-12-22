@@ -12,7 +12,7 @@ El Panel Web de PadelBot funciona directamente desde cualquier navegador (PC, no
 2. Ingresá tu **Usuario** y **Contraseña**.
 3. Hacé clic en **Ingresar**.
 
-<div class="captura-box">📸 <strong>[CAPTURA OPCIONAL]:</strong> Pantalla de inicio de sesión del panel.</div>
+<div class="captura-box">📸 <strong>(../imagenes/00_01_inciar_sesion.png)</strong> Pantalla de inicio de sesión del panel.</div>
 
 ### ¿Olvidaste tu contraseña?
 
