@@ -14,7 +14,7 @@ El Panel Web de PadelBot funciona directamente desde cualquier navegador (PC, no
 
 
 ![Pantalla de inicio de sesión del panel](../imagenes/00_01_iniciar_sesion.png)
-<p>*Pantalla de inicio de sesión del panel.*</p>
+*Pantalla de inicio de sesión del panel.*
 
 
 
