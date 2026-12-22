@@ -17,7 +17,9 @@ Ingresá a **Configuración → Club y Horarios** y completá:
 5. **Hora de corte tarifa nocturna:** horario a partir del cual se aplica automáticamente el precio de noche / luz (ejemplo: `18:00`).
 6. Hacé clic en **Guardar cambios**.
 
-<div class="captura-box">📸 <strong>[CAPTURA OPCIONAL]:</strong> Formulario de Club y Horarios en Configuración.</div>
+![Club y horarios](../imagenes/01_01_datos_club.png)
+
+*Imagen del menú de datos del club y horarios*
 
 ---
 
