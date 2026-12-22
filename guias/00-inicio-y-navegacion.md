@@ -56,6 +56,8 @@ Podés acomodar el menú superior según las herramientas que más usás:
 
 ![menu superior](../imagenes/00_03_barra_menu.png)
 
+*Imagen del menú, ejemplo, mover jugadores en la posición de Difusión, en caso de tenerlo habilitado*
+
 ---
 
 ## Preguntas frecuentes
