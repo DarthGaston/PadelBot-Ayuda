@@ -54,6 +54,8 @@ Podés acomodar el menú superior según las herramientas que más usás:
 2. Arrastrala hacia la izquierda o la derecha hasta la posición que prefieras y soltá.
 3. Si querés volver al orden original, tocá el botón de restablecer orden al final de la barra de pestañas.
 
+![menu superior](../imagenes/00_03_barra_menu.png)
+
 ---
 
 ## Preguntas frecuentes
