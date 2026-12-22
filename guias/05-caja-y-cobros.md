@@ -4,7 +4,7 @@
 
 El módulo **Caja** centraliza todos los ingresos por alquileres de canchas, señas, ventas de mostrador (bebidas, tubos de pelotas, alquiler de paletas) y egresos operativos del club, discriminados por medio de pago.
 
-![modulo caja](../imagenes/05_00_modulo_caja.png)
+![modulo caja](../imagenes/05_00_menu_caja.png)
 
 *Imagen Menú Caja*
 
