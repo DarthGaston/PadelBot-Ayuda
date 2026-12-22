@@ -1,8 +1,12 @@
-# 05. Caja Diaria y Cobros
+# 05. Caja 
 
 <span class="badge-rol">Dirigido a: Administrador / Encargado con permiso de Caja</span>
 
 El módulo **Caja** centraliza todos los ingresos por alquileres de canchas, señas, ventas de mostrador (bebidas, tubos de pelotas, alquiler de paletas) y egresos operativos del club, discriminados por medio de pago.
+
+![modulo caja](../imagenes/05_00_modulo_caja.png)
+
+*Menú Caja*
 
 ---
 
