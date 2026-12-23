@@ -2,7 +2,7 @@
 
 * **Primeros Pasos**
   * [00. Acceso y Navegación](guias/00-inicio-y-navegacion.md)
-  * [01. Configuración del Club](guias/01-configuracion-club.md)
+  * [01. Configuración del Club](guias/01-configuracion.md)
   * [02. Canchas y Tarifas](guias/02-canchas.md)
 
 * **Operación Diaria**
