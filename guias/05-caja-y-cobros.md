@@ -33,10 +33,10 @@ El módulo **Caja** centraliza todos los ingresos por alquileres de canchas, se�
 
 ## 2. ➕ Cargar Gasto u Otro Ingreso
 
-Para movimientos que no provienen de una reserva (venta de kiosco/cantina, compra de hielo, pago a un profesor, retiro de efectivo):
+Para el ingreso de otros movimientos que no provienen del alquiler de la cancha, clases o torneos, se puede ingresar en esta sección del formulario, como así también los egresos:
 
 1. Abrí la pestaña **Caja**.
-2. En el formulario elegí el **tipo** (**Gasto / Contingencia**), **Rubro**, **Descripción**, el **Medio de pago** y el **Monto**.
+2. En el formulario elegí el **tipo** (**Gasto / Contingencia**), **Rubro** (lista desplegable con opciones) , **Descripción**, el **Medio de pago** y el **Monto**.
 3. Hacé clic en **Guardar movimiento**.
 
 ![Carga gastos](../imagenes/05_02_carga_gasto.png)
@@ -63,7 +63,7 @@ Por transparencia y control de caja, los cobros no desaparecen sin dejar rastro:
 
 ## 4. 📈 Recaudación discriminada por rubro / 🔒 Cierres de caja registrados 
 
- 📈 Los ingresos por actividad
+ 📈 Ingresos por actividad
 
  🔒 Cierres del día, estado de la caja en el momento del cierra, pudiendo ver todos los movimientos hasta el momento del cierre.
 
@@ -79,8 +79,8 @@ El módulo tiene dos niveles de permiso independientes:
 
 * **Caja del Día:** permite al encargado del turno cobrar reservas, cargar ventas / gastos y ver el cierre de la jornada actual.
 * **Historial de Caja:** permite consultar fechas anteriores, acumulados mensuales y reportes históricos (reservado para el Administrador, se puede delegar permiso).
-* **🔒 Cerrar caja del día**, permite un arqueo de caja en el momento de cerrar, por ejemplo en caso que haya cambio de turnos.
-* **📥 Exportar CSV**, permite guardar un archivo que puede ser abierto en un Excel o Hoja de Calculo.
+* **🔒 Cerrar caja del día**, permite un arqueo de caja en el momento de cerrar, caso de uso, si se produce cambio de turno.
+* **📥 Exportar CSV**, permite guardar un archivo que puede ser abierto en un Excel o Hoja de Calculo, detallando los movimientos que se produjeron.
 
 ![Caja recaudación y gastos](../imagenes/05_05_caja_recaudacion_gastos.png)
 
