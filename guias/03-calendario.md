@@ -54,7 +54,7 @@ Debajo contás con:
 
 Hacé clic sobre cualquier reserva existente en la grilla para abrir su ficha:
 
-* **Cobrar:** abre el modal de cobro conectado directamente con **Caja** (ver [Guía 05. Caja Diaria y Cobros](guias/05-caja-y-cobros.md)).
+* **Cobrar:** abre el modal de cobro conectado directamente con **Caja** (ver [Guía 05. Caja](guias/05-caja.md)).
 * **Editar / Reprogramar:** permite ajustar datos del turno si tenés permisos.
 * **Cancelar reserva:** libera el horario inmediatamente en la grilla y lo vuelve a ofrecer como disponible en el Bot de WhatsApp.
 

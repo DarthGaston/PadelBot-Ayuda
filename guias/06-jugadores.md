@@ -1,32 +1,41 @@
-# 06. Agenda de Jugadores y Lista Negra
+# 06. Jugadores
 
 <span class="badge-rol">Dirigido a: Administrador / Encargado con permiso de Jugadores</span>
 
 La pestaña **Jugadores** guarda automáticamente a cada persona que reserva por WhatsApp o desde recepción, formando la base de clientes del club para agilizar reservas, consultar historial y proteger tus canchas con la **Lista Negra**.
 
+![Menú jugadores](../imagenes/06_00_inicio.png)
+
+*Imagen del menú Jugadores*
 ---
 
 ## 1. Buscar, crear y editar jugadores
 
-1. Ingresá a **Jugadores** y usá el buscador por nombre o número de teléfono, o los filtros rápidos (todos / activos / bloqueados).
-2. Al cargar o editar un teléfono, el panel incluye un **asistente de formato**: debajo del campo te indica en verde si el número está listo para WhatsApp (`549...`) o te ofrece un botón de sugerencia rápida para corregirlo con un clic.
+1. Usá el buscador por nombre o número de teléfono, o los filtros rápidos (todos / activos / bloqueados).
+2. Al cargar o editar un teléfono se incluye un **asistente de formato**: debajo del campo te indica en verde si el número está listo para WhatsApp (`549...`) o te ofrece un botón de sugerencia rápida para corregirlo con un clic.
 3. Podés agregar notas o etiquetas útiles (categoría, mano hábil, observaciones).
+4. Por defecto se deja marcado la casilla para difusión.
 
+![Buscar editar jugadores](../imagenes/06_01_buscar_crear.png)
+
+*Imagen de Buscar / Editar jugador*
 ---
 
 ## 2. Bloquear a un jugador (Lista Negra)
 
-Si un jugador falta sin avisar reiteradamente o deja una deuda impaga, podés bloquearlo para que el **Bot de WhatsApp** no le permita tomar nuevos turnos y para que recepción reciba una alerta visual:
+Si un jugador falta sin avisar reiteradamente o deja una deuda impaga, podés bloquearlo para que el **Bot de WhatsApp** no le permita tomar nuevos turnos y para que recepción reciba una alerta visual (ver [Guía 08. Alertas](guias/08-centro-de-alertas.md))
 
-1. Buscá al jugador en **Jugadores** y hacé clic en **Bloquear / Lista Negra**.
+1. Buscá al jugador en el recuadro, en la ficha del jugador, hacer click en el botón **Lista Negra**.
 2. Escribí el **motivo del bloqueo** (por ejemplo: *"Faltó 2 veces sin avisar"* o *"Debe saldo del 15/12"*).
 3. El sistema revisa y te muestra en pantalla todos los **compromisos futuros activos** del jugador (reservas, turnos fijos, clases o torneos).
 4. Elegí qué hacer con esos compromisos:
-   * **Mantener** sus reservas ya tomadas y bloquear solo reservas nuevas.
-   * **Cancelar automáticamente** sus compromisos futuros para liberar las canchas.
-5. Confirmá el bloqueo.
+   * **Solo bloquear comunicación en WhatsApp** no permite reserva por ese medio, deriva a recepción
+   * **Bloquear WhatsApp + dar de baja todas sus reservas** en que caso que posea, cancela todas los compromisos activos. 
+5. Click en **Confirmar bloqueo**.
 
-<div class="captura-box">📸 <strong>[CAPTURA OPCIONAL]:</strong> Modal de Lista Negra mostrando motivo y detalle de compromisos futuros.</div>
+![Bloquear jugador](../imagenes/06_02_listanegra.png)
+
+*Imagen de Lista negra*
 
 ### Qué sucede mientras está bloqueado
 
@@ -38,4 +47,4 @@ Si un jugador falta sin avisar reiteradamente o deja una deuda impaga, podés bl
 
 ## 3. Quitar de Lista Negra
 
-Cuando el jugador regularice su situación, buscalo en la pestaña **Jugadores** (usando el filtro de bloqueados) y presioná **Desbloquear**. Volverá a operar normalmente de inmediato.
+Cuando el jugador regularice su situación, buscalo en la pestaña **Jugadores** (usando el filtro de bloqueados) y presioná **Quitar de lista negra**. Volverá a operar normalmente de inmediato.

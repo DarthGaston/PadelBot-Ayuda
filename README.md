@@ -18,7 +18,7 @@ Bienvenido al manual interactivo de **PadelBot**. Acá vas a encontrar guías co
 | **05** | [Caja](guias/05-caja.md) | Cobrar reservas (incluso pagos divididos), cargar gastos y ver el cierre. | Admin / Encargado* |
 | **06** | [Jugadores](guias/06-jugadores.md) | Buscar clientes, normalizar teléfonos y bloquear jugadores problemáticos. | Admin / Encargado* |
 | **07** | [Clases y Torneos](guias/07-clases-y-torneos.md) | Organizar clases grupales, torneos por categoría y bloqueos de canchas. | Admin / Encargado* |
-| **08** | [Centro de Alertas](guias/08-centro-de-alertas.md) | Atender avisos críticos, novedades del bot y contingencias pendientes. | Todos |
+| **08** | [Alertas](guias/08-centro-de-alertas.md) | Atender avisos críticos, novedades del bot y contingencias pendientes. | Todos |
 | **09** | [Bot de WhatsApp](guias/09-bot-whatsapp.md) | Pausar el bot por lluvia, ajustar topes por jugador o probar la conexión con Meta. | Admin |
 | **10** | [Reservas Externas (ATC / Flobi)](guias/10-reservas-externas-imap.md) | Conectar tu casilla de correo y vincular canchas externas al calendario. | Admin |
 | **11** | [Difusiones Masivas](guias/11-difusiones-masivas.md) | Enviar novedades a tus jugadores usando plantillas aprobadas de WhatsApp. | Admin / Encargado* |
