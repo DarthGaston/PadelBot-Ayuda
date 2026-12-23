@@ -11,12 +11,12 @@ Bienvenido al manual interactivo de **PadelBot**. Acá vas a encontrar guías co
 | # | Módulo | Ideal cuando necesitás... | Quién lo usa |
 | :--- | :--- | :--- | :--- |
 | **00** | [Acceso y Navegación](guias/00-inicio-y-navegacion.md) | Iniciar sesión, recuperar tu clave, activar Modo Claro o reordenar pestañas. | Todos |
-| **01** | [Configuración del Club](guias/01-configuracion-club.md) | Definir horarios, duración de turnos, alias de pago y email de recuperación. | Admin |
-| **02** | [Canchas y Tarifas](guias/02-canchas-y-tarifas.md) | Crear o editar canchas, tarifas día/noche y franjas horarias especiales. | Admin / Encargado* |
-| **03** | [Calendario y Reservas](guias/03-calendario-y-reservas.md) | Entender los colores, cargar turnos manuales, marcar feriados o cancelar. | Todos |
-| **04** | [Turnos Fijos Semanales](guias/04-turnos-fijos.md) | Programar abonos semanales recurrentes que se reservan solos. | Admin / Encargado* |
-| **05** | [Caja Diaria y Cobros](guias/05-caja-y-cobros.md) | Cobrar reservas (incluso pagos divididos), cargar gastos y ver el cierre. | Admin / Encargado* |
-| **06** | [Jugadores y Lista Negra](guias/06-jugadores-y-lista-negra.md) | Buscar clientes, normalizar teléfonos y bloquear jugadores problemáticos. | Admin / Encargado* |
+| **01** | [Configuración del Club](guias/01-configuracion.md) | Definir horarios, duración de turnos, alias de pago y email de recuperación. | Admin |
+| **02** | [Canchas](guias/02-canchas.md) | Crear o editar canchas, tarifas día/noche y franjas horarias especiales. | Admin / Encargado* |
+| **03** | [Calendario](guias/03-calendario.md) | Entender los colores, cargar turnos manuales, marcar feriados o cancelar. | Todos |
+| **04** | [Turnos Fijos](guias/04-turnos-fijos.md) | Programar abonos semanales recurrentes que se reservan solos. | Admin / Encargado* |
+| **05** | [Caja](guias/05-caja.md) | Cobrar reservas (incluso pagos divididos), cargar gastos y ver el cierre. | Admin / Encargado* |
+| **06** | [Jugadores](guias/06-jugadores.md) | Buscar clientes, normalizar teléfonos y bloquear jugadores problemáticos. | Admin / Encargado* |
 | **07** | [Clases y Torneos](guias/07-clases-y-torneos.md) | Organizar clases grupales, torneos por categoría y bloqueos de canchas. | Admin / Encargado* |
 | **08** | [Centro de Alertas](guias/08-centro-de-alertas.md) | Atender avisos críticos, novedades del bot y contingencias pendientes. | Todos |
 | **09** | [Bot de WhatsApp](guias/09-bot-whatsapp.md) | Pausar el bot por lluvia, ajustar topes por jugador o probar la conexión con Meta. | Admin |
