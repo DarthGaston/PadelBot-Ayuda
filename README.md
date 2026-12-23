@@ -33,6 +33,6 @@ Bienvenido al manual interactivo de **PadelBot**. Acá vas a encontrar guías co
 Si es tu primer día configurando el club, seguí estas cuatro guías en orden:
 
 1. [Configuración del Club](guias/01-configuracion-club.md) *(horarios, alias y email de seguridad)*.
-2. [Canchas y Tarifas](guias/02-canchas-y-tarifas.md) *(tus canchas reales y valores vigentes)*.
-3. [Calendario y Reservas](guias/03-calendario-y-reservas.md) *(operación diaria en recepción)*.
+2. [Canchas](guias/02-canchas-y-tarifas.md) *(tus canchas reales y valores vigentes)*.
+3. [Calendario](guias/03-calendario-y-reservas.md) *(operación diaria en recepción)*.
 4. [Bot de WhatsApp](guias/09-bot-whatsapp.md) *(reglas del asistente automático y encendido)*.

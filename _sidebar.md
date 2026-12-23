@@ -6,10 +6,10 @@
   * [02. Canchas y Tarifas](guias/02-canchas.md)
 
 * **Operación Diaria**
-  * [03. Calendario y Reservas](guias/03-calendario.md)
-  * [04. Turnos Fijos Semanales](guias/04-turnos-fijos.md)
-  * [05. Caja Diaria y Cobros](guias/05-caja.md)
-  * [06. Jugadores y Lista Negra](guias/06-jugadores.md)
+  * [03. Calendario](guias/03-calendario.md)
+  * [04. Turnos Fijos](guias/04-turnos-fijos.md)
+  * [05. Caja](guias/05-caja.md)
+  * [06. Jugadores](guias/06-jugadores.md)
   * [07. Clases y Torneos](guias/07-clases-y-torneos.md)
   * [08. Centro de Alertas](guias/08-centro-de-alertas.md)
 
