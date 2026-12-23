@@ -1,4 +1,4 @@
-# 03. Calendario y Reservas
+# 03. Calendario
 
 <span class="badge-rol">Dirigido a: Administrador y Encargados</span>
 
