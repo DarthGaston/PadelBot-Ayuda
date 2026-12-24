@@ -7,6 +7,7 @@ PadelBot separa las actividades grupales y competencias en dos pestañas dedicad
 ![menú clases](../imagenes/07_00_clases.png)
 
 *Imagen menú Clases*
+
 ---
 
 ## 1. Clases Grupales
@@ -21,6 +22,7 @@ En la pestaña **Clases** las actividades se organizan automáticamente agrupada
 ![creación clases](../imagenes/07_01_crear_clases.png)
 
 *Imagen crear Nueva Clase*
+
 ---
 
 ## Consejos rápidos
