@@ -2,7 +2,7 @@
 
 <span class="badge-rol">Dirigido a: Administrador / Encargado con permisos de Clases / Torneos</span>
 
-PadelBot separa las actividades grupales y competencias en dos pestañas dedicadas para que tanto tu recepción como el Bot de WhatsApp puedan inscribir jugadores y mantener bloqueadas las canchas automáticamente.
+PadelBot separa las actividades para que tanto tu recepción como el Bot de WhatsApp puedan inscribir jugadores y mantener bloqueadas las canchas automáticamente.
 
 ![menú clases](../imagenes/07_00_clases.png)
 
