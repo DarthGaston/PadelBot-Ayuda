@@ -18,8 +18,6 @@ En la pestaña **Clases** las actividades se organizan automáticamente agrupada
 3. **Inscripciones:** podés anotar alumnos manualmente desde la tarjeta de la clase (registrando nombre, teléfono y nivel declarado) o dejar que los jugadores se inscriban solos conversando con el **Bot de WhatsApp**.
 4. Cada tarjeta muestra el cupo ocupado y permite dar de baja alumnos si se libera un lugar.
 
-<div class="captura-box">📸 <strong>[CAPTURA OPCIONAL]:</strong> Pestaña Clases agrupada por día con listado de alumnos inscriptos.</div>
-
 ![creación clases](../imagenes/07_01_crear_clases.png)
 
 *Imagen crear Nueva Clase*
