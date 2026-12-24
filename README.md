@@ -17,12 +17,13 @@ Bienvenido al manual interactivo de **PadelBot**. Acá vas a encontrar guías co
 | **04** | [Turnos Fijos](guias/04-turnos-fijos.md) | Programar abonos semanales recurrentes que se reservan solos. | Admin / Encargado* |
 | **05** | [Caja](guias/05-caja.md) | Cobrar reservas (incluso pagos divididos), cargar gastos y ver el cierre. | Admin / Encargado* |
 | **06** | [Jugadores](guias/06-jugadores.md) | Buscar clientes, normalizar teléfonos y bloquear jugadores problemáticos. | Admin / Encargado* |
-| **07** | [Clases y Torneos](guias/07-clases-y-torneos.md) | Organizar clases grupales, torneos por categoría y bloqueos de canchas. | Admin / Encargado* |
-| **08** | [Alertas](guias/08-centro-de-alertas.md) | Atender avisos críticos, novedades del bot y contingencias pendientes. | Todos |
-| **09** | [Bot de WhatsApp](guias/09-bot-whatsapp.md) | Pausar el bot por lluvia, ajustar topes por jugador o probar la conexión con Meta. | Admin |
-| **10** | [Reservas Externas (ATC / Flobi)](guias/10-reservas-externas-imap.md) | Conectar tu casilla de correo y vincular canchas externas al calendario. | Admin |
-| **11** | [Difusiones Masivas](guias/11-difusiones-masivas.md) | Enviar novedades a tus jugadores usando plantillas aprobadas de WhatsApp. | Admin / Encargado* |
-| **12** | [Usuarios y Permisos](guias/12-usuarios-y-permisos.md) | Dar de alta encargados y decidir exactamente qué módulos puede ver cada uno. | Admin |
+| **07** | [Clases](guias/07-clases.md) | Organizar clases grupales. | Admin / Encargado* |
+| **08** | [Torneos](guias/08-torneos.md) | Organizar torneos |Admin / Encargado* |
+| **09** | [Alertas](guias/09-centro-de-alertas.md) | Atender avisos críticos, novedades del bot y contingencias pendientes. | Todos |
+| **10** | [Bot de WhatsApp](guias/10-bot-whatsapp.md) | Pausar el bot por lluvia, ajustar topes por jugador o probar la conexión con Meta. | Admin |
+| **11** | [Reservas Externas (ATC / Flobi)](guias/11-reservas-externas-imap.md) | Conectar tu casilla de correo y vincular canchas externas al calendario. | Admin |
+| **12** | [Difusiones Masivas](guias/12-difusiones-masivas.md) | Enviar novedades a tus jugadores usando plantillas aprobadas de WhatsApp. | Admin / Encargado* |
+| **13** | [Usuarios y Permisos](guias/13-usuarios-y-permisos.md) | Dar de alta encargados y decidir exactamente qué módulos puede ver cada uno. | Admin |
 
 *\*Visible para Encargados solo si el Administrador habilitó ese permiso.*
 

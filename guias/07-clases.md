@@ -1,9 +1,12 @@
-# 07. Clases y Torneos
+# 07. Clases
 
 <span class="badge-rol">Dirigido a: Administrador / Encargado con permisos de Clases / Torneos</span>
 
 PadelBot separa las actividades grupales y competencias en dos pestañas dedicadas para que tanto tu recepción como el Bot de WhatsApp puedan inscribir jugadores y mantener bloqueadas las canchas automáticamente.
 
+![menú clases](../imagenes/07_00_clases.png)
+
+*Imagen menú Clases*
 ---
 
 ## 1. Clases Grupales
@@ -17,19 +20,11 @@ En la pestaña **Clases** las actividades se organizan automáticamente agrupada
 
 <div class="captura-box">📸 <strong>[CAPTURA OPCIONAL]:</strong> Pestaña Clases agrupada por día con listado de alumnos inscriptos.</div>
 
----
+![creación clases](../imagenes/07_01_crear_clases.png)
 
-## 2. Torneos
-
-En la pestaña **Torneos** gestionás competencias de fin de semana o fechas especiales:
-
-1. Creá el torneo definiendo **nombre**, **fecha de inicio y fin**, **precio por jugador** y **canchas bloqueadas**.
-2. Agregá las **categorías** habilitadas (ejemplo: *6ta Caballeros*, *7ma Damas*, *Suma 12 Libre*) con su **cupo máximo de parejas**.
-3. Las canchas seleccionadas quedan bloqueadas en color **violeta** en el Calendario durante el torneo.
-4. **Parejas inscriptas:** desde la ficha del torneo ves las parejas anotadas (tanto cargadas en el panel como recibidas por el Bot de WhatsApp), sus teléfonos y el estado de pago (*pendiente* / *confirmada*).
-
+*Imagen crear Nueva Clase*
 ---
 
 ## Consejos rápidos
 
-* Si querés limitar a cuántas clases o torneos simultáneos puede anotarse un mismo jugador desde WhatsApp, configurá esos topes en **Configuración → 💬 Bot WhatsApp** (`0` significa sin límite).
+* Si querés limitar a cuántas clases simultáneos puede anotarse un mismo jugador desde WhatsApp, configurá esos topes en **Configuración → 💬 Bot WhatsApp** (`0` significa sin límite).
