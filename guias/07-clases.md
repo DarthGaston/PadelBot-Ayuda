@@ -1,6 +1,6 @@
 # 07. Clases
 
-<span class="badge-rol">Dirigido a: Administrador / Encargado con permisos de Clases / Torneos</span>
+<span class="badge-rol">Dirigido a: Administrador / Encargado con permisos de Clases</span>
 
 PadelBot separa las actividades para que tanto tu recepción como el Bot de WhatsApp puedan inscribir jugadores y mantener bloqueadas las canchas automáticamente.
 
