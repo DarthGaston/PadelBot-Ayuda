@@ -88,9 +88,13 @@ Disponible para *Convencional*, *Liga*, *Americano*, *Mexicano* y *Sube y Baja*:
 
 Te permite asignar **cancha** y **horario** a cada partido de zonas o llaves, manteniendo organizada la rotación de canchas durante toda la jornada.
 
-![orden de juego A](../imagenes/08_03_03_orden_juegoA.png)![orden de juego B](../imagenes/08_03_03_orden_juegoB.png)
+![orden de juego A](../imagenes/08_03_03_orden_juegoA.png)
 
-**
+*Imagen pantalla Orden de Juego*
+
+![orden de juego B](../imagenes/08_03_03_orden_juegoB.png)
+
+*Imagen Fase de grupo con orden de juego*
 
 ### 3.4. Pestaña `🏆 Llaves` (Cuadro eliminatorio)
 
