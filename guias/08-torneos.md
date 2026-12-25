@@ -52,6 +52,10 @@ En la pestaña **Torneos** cada evento aparece como una tarjeta resumen con sus 
 
 Si el torneo tiene varias categorías, en la parte superior del modal podés cambiar de categoría con un clic para gestionar cada cuadro por separado.
 
+![Gestion torneo](../imagenes/08_03_00_panel_torneos.png)
+
+*Imagen de los torneos habilitados*
+
 ### 3.1. Pestaña `👥 Inscriptos` (Altas, cobros y bajas)
 
 Desde esta pestaña administrás a todos los participantes de la categoría seleccionada:
@@ -61,6 +65,10 @@ Desde esta pestaña administrás a todos los participantes de la categoría sele
   * **💰 Seña/Pago:** permite registrar un pago parcial o elegir el medio de pago.
   * **Saldar:** liquida el saldo restante en un clic. Todos los cobros impactan automáticamente en **[Caja Diaria y Cobros](guias/05-caja-y-cobros.md)**.
 * **Dar de baja:** presioná **✕** para eliminar una inscripción y liberar el cupo al instante.
+
+![Inscriptos](../imagenes/08_03_01_inscriptos.png)
+
+*Imagen listado de jugadores Incriptos*
 
 ### 3.2. Pestaña `📋 Zonas y Tabla` (Fase de grupos / Rondas)
 
@@ -72,17 +80,29 @@ Disponible para *Convencional*, *Liga*, *Americano*, *Mexicano* y *Sube y Baja*:
 4. **Cargar resultados:** en cada partido hacé clic en **📝 Resultado**, ingresá los games/sets (o marcá **W.O.** si una pareja no se presentó) y guardá. La tabla de posiciones (`PJ`, `PG`, `PP`, `Games`, `Dif` y `Pts`) se actualiza al instante.
 5. Cuando terminen las zonas (en torneos convencionales), tocá **🏆 Ir a Llaves →**.
 
-### 3.3. Pestaña `🏆 Llaves` (Cuadro eliminatorio)
+![gestion torneo](../imagenes/08_03_02_gestion_torneo.png)
+
+*Imagen Fase de grupos*
+
+### 3.3. Pestaña `📅 Orden de Juego`
+
+Te permite asignar **cancha** y **horario** a cada partido de zonas o llaves, manteniendo organizada la rotación de canchas durante toda la jornada.
+
+![orden de juego](../imagenes/08_03_03_orden_juegoA.png)(../imagenes/08_03_03_orden_juegoB.png)
+
+**
+
+### 3.4. Pestaña `🏆 Llaves` (Cuadro eliminatorio)
 
 Disponible para *Convencional* y *Eliminación directa*:
 
 1. Definí cuántos clasifican por zona (*1° y 2° de cada zona* o *Solo el 1°*) y si querés **completar con mejores 3°**.
-2. Pulsá **⚡ Generar Llaves** para armar el cuadro automáticamente (el sistema asigna **BYE** cuando la cantidad de clasificados no es potencia de 2).
+2. Pulsá **⚡ Generar Llaves** para armar el cuadro automáticamente (el sistema asigna **BYE** cuando la cantidad de clasificados no es potencia de 2). Seleccionar Orden de Juego para programar los horarios.
 3. Cargá el resultado de cada cruce con **📝 Resultado**: el ganador avanza automáticamente a la ronda siguiente hasta consagrar al **🏆 Campeón** de la categoría.
 
-### 3.4. Pestaña `📅 Orden de Juego`
+![torneo llave](../imagenes/08_03_04_torneo_llave.png)
 
-Te permite asignar **cancha** y **horario** a cada partido de zonas o llaves, manteniendo organizada la rotación de canchas durante toda la jornada.
+*Imagen Cuadro Emilinatorio (llaves)*
 
 ---
 
@@ -90,22 +110,29 @@ Te permite asignar **cancha** y **horario** a cada partido de zonas o llaves, ma
 
 En la barra superior del modal de **Gestionar Torneo** contás con cuatro herramientas pensadas para que los jugadores y el público sigan el torneo en tiempo real sin tener que preguntar en recepción:
 
+![herramientas torneo](../imagenes/08_04_00_torneo_compartir.png)
+
+*Imagen de las herramientas*
+
 ### 📺 Pantalla TV (`torneo-tv`)
 
-Al hacer clic en **📺 Pantalla TV** se abre una página pública dedicada (`torneo-tv`) optimizada para proyectar en un **televisor o monitor en el club** (recepción, buffet o quincho) y también para ver desde cualquier celular:
+Al hacer clic en **📺 Pantalla TV** se abre una página pública dedicada (`torneo-tv`) optimizada para proyectar en un **televisor o monitor en el club** y también para ver desde cualquier celular:
 
-* **Sin usuario ni contraseña:** es una vista de **solo lectura**, segura para compartir con jugadores y acompañantes.
+* **Sin usuario ni contraseña:** es una vista de **solo lectura**, segura para compartir con jugadores y el público.
 * **Actualización en tiempo real:** cada vez que cargás un resultado, movés una zona o asignás un horario en el panel, la pantalla TV refleja los cambios automáticamente.
 * **Qué muestra:** tablas de posiciones de cada zona, resultados de partidos, cruces de llaves eliminatorias, próximos partidos por cancha/horario y el banner de campeón al finalizar.
+* **Campo Buscar:** filtro para resaltar el juegador seleccionado para un mejor seguimiento.
 
 > **Consejo para el día del torneo:** abrí **📺 Pantalla TV** en el navegador de la tele del club y presioná **`F11`** para dejarlo en pantalla completa.
 
+![torneo tv](../imagenes/08_04_01_torneo_tv.png)
+
+*Imagen de Torneo TV*
+
 ### 📱 Cartel QR
 
-Hacé clic en **📱 Cartel QR** para generar un cartel listo para imprimir y pegar en la entrada, el buffet o las canchas. Cuando un jugador escanea el código con la cámara de su celular, entra directo a la página en vivo (`torneo-tv`) de ese torneo para consultar:
-* En qué zona le tocó y cómo va su tabla.
-* A qué hora y en qué cancha juega su próximo partido.
-* Cómo avanzan las llaves eliminatorias.
+Hacé clic en **📱 Cartel QR** para generar un cartel listo para imprimir. Cuando un jugador escanea el código con la cámara de su celular, entra directo a la página en vivo (`torneo-tv`).
+
 
 ### 🖨️ Imprimir / PDF y 📋 Copiar Resumen
 
