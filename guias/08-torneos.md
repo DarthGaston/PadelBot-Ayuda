@@ -86,11 +86,15 @@ Disponible para *Convencional*, *Liga*, *Americano*, *Mexicano* y *Sube y Baja*:
 
 ### 3.3. Pestaña `📅 Orden de Juego`
 
-Te permite asignar **cancha** y **horario** a cada partido de zonas o llaves, manteniendo organizada la rotación de canchas durante toda la jornada.
+Te permite asignar **cancha** y **horario** a cada partido de zonas o llaves,  manteniendo organizada la rotación de canchas durante toda la jornada.
+
+Por defecto la duración de los partidos es 60', con opción a modificar.
+
+ Se puede usar la opción **Autoprogramar Canchas y Horarios** o cargar manualmente la asignación de cancha y horario.
 
 ![orden de juego A](../imagenes/08_03_03_orden_juegoA.png)
 
-*Imagen pantalla Orden de Juego*
+*Imagen asignar Orden de Juego*
 
 ![orden de juego B](../imagenes/08_03_03_orden_juegoB.png)
 
