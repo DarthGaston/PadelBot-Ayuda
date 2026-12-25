@@ -1,4 +1,4 @@
-# 07. Torneos
+# 08. Torneos
 
 <span class="badge-rol">Dirigido a: Administrador / Encargado con permiso de Torneos</span>
 
@@ -10,12 +10,15 @@ La pestaña **Torneos** te permite organizar y administrar todas las competencia
 
 PadelBot es flexible para adaptarse a cualquier formato que maneje tu club. Según cómo configures las fechas, los cupos y los nombres de las categorías, podés gestionar:
 
-| Tipo de torneo | Cómo funciona habitualmente | Cómo cargarlo en PadelBot |
+| Tipo de torneo | Cómo funciona | Ideal para... |
 | :--- | :--- | :--- |
-| **Tradicional por Categorías** | Competencia de fin de semana (viernes a domingo) con fase de zonas y llaves eliminatorias por nivel. | Cargá fecha de inicio y fin (ej. viernes a domingo) y agregá cada categoría por separado (*5ta Caballeros*, *6ta Caballeros*, *7ma Damas*, *Mixto*). |
-| **Torneo Suma** | Parejas armadas según la suma de categorías de ambos jugadores (ej. *Suma 12*, *Suma 13*, *Suma 15*). | Creá el torneo y definí las categorías con el nombre de cada suma y su cupo máximo de parejas. |
-| **Americano / Relámpago** | Formato rápido de un solo día (o una tarde/noche) con partidos cortos, ideal para llenar horarios valle o feriados. | Configurá la misma fecha de inicio y fin, bloqueá las canchas solo en la franja del evento y definí un cupo cerrado (ej. 8 o 12 parejas). |
-| **Liga o Circuito por Fechas** | Competencia dividida en varias jornadas a lo largo del mes o temporada. | Creá cada fecha como un torneo independiente (ej. *Liga Otoño — Fecha 1*) para mantener ordenados los inscriptos, los bloqueos de cancha y los cobros de cada jornada. |
+| **Convencional (Zonas + Llaves)** | Fase inicial de grupos (todos contra todos dentro de cada zona) seguida de llaves eliminatorias (cuartos, semifinales y final). | Torneos clásicos de fin de semana por categorías (*5ta*, *6ta*, *7ma*, *Suma*, etc.). |
+| **Eliminación directa** | Cruces mano a mano desde la primera ronda: la pareja que gana avanza y la que pierde queda eliminada. | Competencias ágiles con muchas parejas y poco tiempo disponible. |
+| **Americano** | Partidos cortos rotativos en una misma jornada donde todos juegan contra distintos rivales sumando puntos en una tabla general. | Llenar tardes, noches o feriados con alta rotación y clima dinámico. |
+| **Mexicano** | Similar al Americano, pero los cruces de cada ronda se arman automáticamente según la tabla de posiciones del momento (punteros contra punteros). | Jornadas competitivas donde buscás partidos cada vez más parejos a medida que avanza el evento. |
+| **Liga (Todos contra todos)** | Todas las parejas o jugadores inscriptos se enfrentan entre sí, definiendo las posiciones finales por acumulación de puntos. | Circuitos regulares o torneos internos con grupos medianos/chicos. |
+| **Sube y Baja (Rey de Cancha)** | Partidos por tiempo o por games donde las parejas ganadoras suben hacia la cancha principal (*Rey*) y las que pierden bajan una cancha. | Eventos sociales/competitivos de 2 a 3 horas con mucho ritmo y sin tiempos muertos. |
+| **Cancha Libre (Social)** | Encuentro recreativo abierto con rotación libre de partidos, sin tabla eliminatoria estricta. | Jornadas de integración, bienvenida de nuevos jugadores o eventos sociales del club. |
 
 ---
 
