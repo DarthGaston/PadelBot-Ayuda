@@ -2,18 +2,18 @@
 
 <span class="badge-rol">Dirigido a: Administrador / Encargado con permiso de Torneos</span>
 
-La pestaña **Torneos** te permite organizar y administrar todas las competencias de tu club en un solo lugar: definís fechas, categorías, cupos máximos y precios, bloqueás automáticamente las canchas en el **Calendario** y dejás que los jugadores se inscriban tanto desde recepción como a través del **Bot de WhatsApp**.
+La pestaña **Torneos** te permite organizar y administrar todas las competencias y encuentros de tu club de principio a fin: elegís la modalidad, bloqueás automáticamente las canchas en el **Calendario**, gestionás inscripciones y cobros, armás zonas, llaves y orden de juego, y compartís los resultados en vivo en una **Pantalla TV (`torneo-tv`)** o desde el celular de cada jugador mediante código QR.
 
 ---
 
-## 1. Tipos de torneos que podés organizar
+## 1. Tipos de torneos disponibles
 
-PadelBot es flexible para adaptarse a cualquier formato que maneje tu club. Según cómo configures las fechas, los cupos y los nombres de las categorías, podés gestionar:
+Al crear un evento podés elegir entre **7 modalidades** adaptadas a cualquier dinámica de club:
 
 | Tipo de torneo | Cómo funciona | Ideal para... |
 | :--- | :--- | :--- |
 | **Convencional (Zonas + Llaves)** | Fase inicial de grupos (todos contra todos dentro de cada zona) seguida de llaves eliminatorias (cuartos, semifinales y final). | Torneos clásicos de fin de semana por categorías (*5ta*, *6ta*, *7ma*, *Suma*, etc.). |
-| **Eliminación directa** | Cruces mano a mano desde la primera ronda: la pareja que gana avanza y la que pierde queda eliminada. | Competencias ágiles con muchas parejas y poco tiempo disponible. |
+| **Eliminación directa** | Cruces mano a mano desde la primera ronda: la pareja que gana avanza y la que pierde queda eliminada (con *BYE* automáticos si hace falta). | Competencias ágiles con muchas parejas y poco tiempo disponible. |
 | **Americano** | Partidos cortos rotativos en una misma jornada donde todos juegan contra distintos rivales sumando puntos en una tabla general. | Llenar tardes, noches o feriados con alta rotación y clima dinámico. |
 | **Mexicano** | Similar al Americano, pero los cruces de cada ronda se arman automáticamente según la tabla de posiciones del momento (punteros contra punteros). | Jornadas competitivas donde buscás partidos cada vez más parejos a medida que avanza el evento. |
 | **Liga (Todos contra todos)** | Todas las parejas o jugadores inscriptos se enfrentan entre sí, definiendo las posiciones finales por acumulación de puntos. | Circuitos regulares o torneos internos con grupos medianos/chicos. |
@@ -24,54 +24,93 @@ PadelBot es flexible para adaptarse a cualquier formato que maneje tu club. Seg�
 
 ## 2. Cómo crear un torneo paso a paso
 
-1. Ingresá a la pestaña **Torneos** y hacé clic en **Nuevo torneo** (o completá el formulario de alta).
+1. Ingresá a la pestaña **Torneos** y hacé clic en **+ Nuevo torneo**.
 2. Completá los **datos generales**:
-   * **Nombre del torneo:** usá un título claro que identifique el evento (por ejemplo: *Torneo Apertura Abril* o *Americano Sábado Nocturno*).
-   * **Fecha de inicio y fecha de fin:** rango de días en los que se disputa la competencia.
-   * **Precio de inscripción:** valor por jugador o por pareja según la modalidad del club.
+   * **Nombre del torneo:** usá un título claro (por ejemplo: *Torneo Apertura Abril*, *Americano Sábado Nocturno* o *Rey de Cancha Viernes*).
+   * **Tipo de torneo y modalidad:** elegí una de las 7 modalidades y si se juega **Individual** o **Por parejas**.
+   * **Fecha de inicio, fecha de fin y horario:** rango de días y horas en los que se disputa el evento.
+   * **Precio por jugador:** valor de la inscripción (el sistema calcula automáticamente el total esperado y lo cobrado).
    * **Canchas bloqueadas:** seleccioná qué canchas quedan afectadas al torneo.
 3. Configurá las **Categorías y Cupos**:
-   * Agregá cada categoría habilitada (ejemplo: *6ta Caballeros*, *7ma Damas*, *Suma 13*).
-   * Indicá el **cupo máximo de parejas** para cada una. Cuando una categoría llega al límite, el sistema cierra automáticamente nuevas inscripciones en esa división.
+   * Agregá cada categoría habilitada (ejemplo: *6ta Caballeros*, *7ma Damas*, *Suma 13*, *Libre Mixto*).
+   * Indicá el **cupo máximo** para cada una. Cuando una categoría llega al límite, el sistema cierra automáticamente nuevas inscripciones en esa división.
 4. Hacé clic en **Guardar torneo**.
 
-![Formulario de creación de torneo y categorías](../imagenes/07_01_crear_torneo.png)
+### Impacto automático en el Calendario y en el Bot
 
-*Formulario de creación de torneo con categorías y bloqueo de canchas.*
-
----
-
-## 3. Impacto automático en el Calendario y en el Bot
-
-Apenas guardás un torneo, el sistema coordina dos áreas de forma automática:
-
-* **Bloqueo en el Calendario:** las canchas seleccionadas pasan a mostrarse en color **violeta** durante los días del torneo, evitando que recepción o un jugador por WhatsApp alquilen por error una cancha afectada a la competencia.
-* **Inscripción por Bot de WhatsApp:** los jugadores que escriban al WhatsApp del club pueden consultar los torneos abiertos, ver las categorías con cupo disponible y anotarse indicando su nombre y el de su compañero.
-  > **Control de cupos por jugador:** podés definir a cuántos torneos activos puede anotarse una misma persona desde WhatsApp en **[Configuración → Bot de WhatsApp](guias/09-bot-whatsapp.md)** (`0` significa sin límite).
+* **Bloqueo en el Calendario:** las canchas seleccionadas pasan a mostrarse en color **violeta** durante los días y horarios del torneo, evitando que recepción o el Bot alquilen por error una cancha ocupada.
+* **Inscripción por Bot de WhatsApp:** los jugadores pueden consultar los torneos abiertos y anotarse por WhatsApp. Podés definir el límite de torneos activos por jugador en **[Configuración → Bot de WhatsApp](guias/09-bot-whatsapp.md)** (`0` = sin límite).
 
 ---
 
-## 4. Gestión de parejas inscriptas y pagos
+## 3. Cómo gestionar un torneo desde el panel
 
-Al abrir la ficha de un torneo ves el listado completo de parejas anotadas (tanto las cargadas en recepción como las recibidas por el Bot de WhatsApp):
+En la pestaña **Torneos** cada evento aparece como una tarjeta resumen con sus categorías, cupos y estado de recaudación. Desde ahí tenés dos accesos directos al panel de gestión:
 
-### Anotar una pareja manualmente
-1. Dentro de la tarjeta del torneo, seleccioná la **categoría** correspondiente.
-2. Cargá los datos de los dos jugadores (nombre y teléfono; podés usar el autocompletado de la agenda de **[Jugadores](guias/06-jugadores-y-lista-negra.md)**).
-   * Si alguno de los jugadores figura en **Lista Negra**, el panel te muestra una alerta roja antes de confirmar la inscripción.
-3. Guardá la inscripción para descontar el cupo automáticamente.
+* **👥 Inscriptos (X):** abre directamente la lista de jugadores/parejas y el alta rápida.
+* **🏆 Gestionar Torneo:** abre el centro de control completo del torneo con sus pestañas operativas.
 
-### Controlar estado de pago
-Cada pareja cuenta con un indicador de estado para llevar el control administrativo sin planillas externas:
-* **Pendiente:** la pareja reservó su lugar pero todavía no abonó la inscripción.
-* **Confirmada / Pagada:** inscripción abonada. Recordá registrar el ingreso correspondiente en **[Caja Diaria y Cobros](guias/05-caja-y-cobros.md)** para que figure en el cierre del día.
+Si el torneo tiene varias categorías, en la parte superior del modal podés cambiar de categoría con un clic para gestionar cada cuadro por separado.
 
-### Dar de baja una pareja
-Si una pareja avisa que no puede participar, hacé clic en **Eliminar / Dar de baja** sobre su fila. El cupo se libera en el acto para que otra pareja pueda inscribirse desde recepción o por WhatsApp.
+### 3.1. Pestaña `👥 Inscriptos` (Altas, cobros y bajas)
 
-![Listado de parejas inscriptas y estados de pago](../imagenes/07_02_inscriptos_torneo.png)
+Desde esta pestaña administrás a todos los participantes de la categoría seleccionada:
 
-*Ficha del torneo con parejas inscriptas, categorías y estado de pago.*
+* **Inscribir manualmente:** usá el formulario superior para cargar nombre, celular (con autocompletado de **[Jugadores](guias/06-jugadores-y-lista-negra.md)** y alerta automática si está en **Lista Negra**) y sexo.
+* **Registrar cobros:** cada fila muestra el estado de pago (*Pendiente*, *Señado* o *Pagado*) y dos botones rápidos:
+  * **💰 Seña/Pago:** permite registrar un pago parcial o elegir el medio de pago.
+  * **Saldar:** liquida el saldo restante en un clic. Todos los cobros impactan automáticamente en **[Caja Diaria y Cobros](guias/05-caja-y-cobros.md)**.
+* **Dar de baja:** presioná **✕** para eliminar una inscripción y liberar el cupo al instante.
+
+### 3.2. Pestaña `📋 Zonas y Tabla` (Fase de grupos / Rondas)
+
+Disponible para *Convencional*, *Liga*, *Americano*, *Mexicano* y *Sube y Baja*:
+
+1. Elegí el **tamaño preferido de zona** (por ejemplo, *Zonas de 3* o *Zonas de 4*) y tildá si querés **Sortear orden al azar**.
+2. Hacé clic en **🔀 Regenerar Zonas y Partidos** para armar automáticamente los grupos y todos los cruces.
+3. **Mover un jugador/pareja de zona:** si necesitás reacomodar un grupo manualmente, usá el selector de zona junto a su nombre (*Zona A*, *Zona B*, etc.) y el sistema recalcula los cruces de ambas zonas.
+4. **Cargar resultados:** en cada partido hacé clic en **📝 Resultado**, ingresá los games/sets (o marcá **W.O.** si una pareja no se presentó) y guardá. La tabla de posiciones (`PJ`, `PG`, `PP`, `Games`, `Dif` y `Pts`) se actualiza al instante.
+5. Cuando terminen las zonas (en torneos convencionales), tocá **🏆 Ir a Llaves →**.
+
+### 3.3. Pestaña `🏆 Llaves` (Cuadro eliminatorio)
+
+Disponible para *Convencional* y *Eliminación directa*:
+
+1. Definí cuántos clasifican por zona (*1° y 2° de cada zona* o *Solo el 1°*) y si querés **completar con mejores 3°**.
+2. Pulsá **⚡ Generar Llaves** para armar el cuadro automáticamente (el sistema asigna **BYE** cuando la cantidad de clasificados no es potencia de 2).
+3. Cargá el resultado de cada cruce con **📝 Resultado**: el ganador avanza automáticamente a la ronda siguiente hasta consagrar al **🏆 Campeón** de la categoría.
+
+### 3.4. Pestaña `📅 Orden de Juego`
+
+Te permite asignar **cancha** y **horario** a cada partido de zonas o llaves, manteniendo organizada la rotación de canchas durante toda la jornada.
+
+---
+
+## 4. Visualización en vivo: Pantalla TV (`torneo-tv`), Cartel QR y PDF
+
+En la barra superior del modal de **Gestionar Torneo** contás con cuatro herramientas pensadas para que los jugadores y el público sigan el torneo en tiempo real sin tener que preguntar en recepción:
+
+### 📺 Pantalla TV (`torneo-tv`)
+
+Al hacer clic en **📺 Pantalla TV** se abre una página pública dedicada (`torneo-tv`) optimizada para proyectar en un **televisor o monitor en el club** (recepción, buffet o quincho) y también para ver desde cualquier celular:
+
+* **Sin usuario ni contraseña:** es una vista de **solo lectura**, segura para compartir con jugadores y acompañantes.
+* **Actualización en tiempo real:** cada vez que cargás un resultado, movés una zona o asignás un horario en el panel, la pantalla TV refleja los cambios automáticamente.
+* **Qué muestra:** tablas de posiciones de cada zona, resultados de partidos, cruces de llaves eliminatorias, próximos partidos por cancha/horario y el banner de campeón al finalizar.
+
+> **Consejo para el día del torneo:** abrí **📺 Pantalla TV** en el navegador de la tele del club y presioná **`F11`** para dejarlo en pantalla completa.
+
+### 📱 Cartel QR
+
+Hacé clic en **📱 Cartel QR** para generar un cartel listo para imprimir y pegar en la entrada, el buffet o las canchas. Cuando un jugador escanea el código con la cámara de su celular, entra directo a la página en vivo (`torneo-tv`) de ese torneo para consultar:
+* En qué zona le tocó y cómo va su tabla.
+* A qué hora y en qué cancha juega su próximo partido.
+* Cómo avanzan las llaves eliminatorias.
+
+### 🖨️ Imprimir / PDF y 📋 Copiar Resumen
+
+* **🖨️ Imprimir / PDF:** genera una hoja prolija en formato imprimible (o descargable en PDF) con todas las zonas, tablas, llaves y el código QR en el encabezado, ideal para llevar control en papel en la mesa de control.
+* **📋 Copiar Resumen:** copia al portapapeles un resumen en texto listo para pegar y compartir en grupos de WhatsApp del club.
 
 ---
 
@@ -80,13 +119,14 @@ Si una pareja avisa que no puede participar, hacé clic en **Eliminar / Dar de b
 Una vez creado el torneo y verificados los cupos:
 
 1. Ingresá a **[Difusiones Masivas](guias/11-difusiones-masivas.md)**.
-2. Elegí tu plantilla aprobada de lanzamiento de torneo (por ejemplo, indicando fecha, categorías y valor).
+2. Elegí tu plantilla aprobada de lanzamiento de torneo (indicando modalidad, fecha, categorías y valor).
 3. Enviá el aviso a tu base de jugadores para que puedan responder directamente al Bot de WhatsApp y anotarse en minutos.
 
 ---
 
 ## 6. Edición, suspensión y buenas prácticas
 
-* **Modificar datos de un torneo activo:** hacé clic en **Editar** en la tarjeta del torneo para ajustar fechas, precio, cupos o agregar una categoría nueva si hubo mucha demanda.
-* **Suspensión por lluvia o reprogramación:** si necesitás suspender un torneo en canchas descubiertas, editá las fechas para reprogramarlo (o eliminalo/desactivalo) y las canchas volverán a quedar libres en verde en el Calendario.
-* **Cierre prolijo:** al finalizar el torneo, verificá que todas las inscripciones cobradas estén asentadas en **Caja** y revisá **[Alertas](guias/08-centro-de-alertas.md)** por si quedó alguna novedad pendiente de recepción.
+* **Modificar datos de un torneo activo:** hacé clic en **✏️ Editar** en la tarjeta del torneo para ajustar fechas, modalidad, precio, cupos o agregar una categoría nueva.
+* **Reiniciar zonas o llaves:** si necesitás volver a sortear después de haber cargado resultados, el sistema te pedirá una confirmación escrita para evitar borrados accidentales.
+* **Suspensión por lluvia o reprogramación:** editá las fechas del torneo para reprogramarlo (o eliminalo si se cancela) y las canchas volverán a quedar libres en verde en el Calendario.
+* **Cierre prolijo:** al finalizar el torneo, verificá que todas las inscripciones figuren saldadas en **Caja** y revisá **[Alertas](guias/08-centro-de-alertas.md)** por si quedó alguna novedad pendiente.
